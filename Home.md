@@ -1,18 +1,20 @@
 Robo Desvia 🤖
 📌 Visão Geral
 
-O Robo Desvia é um projeto desenvolvido nas aulas de Robótica e Eletrônica no SENAC.
-O objetivo do robô é detectar obstáculos por movimento e desviar automaticamente, aplicando conceitos de montagem e eletrônica.
+O Robo Desvia é um projeto em desenvolvimento nas aulas de Robótica e Eletrônica no SENAC.
+A proposta é criar um robô capaz de se movimentar e desviar de obstáculos, aplicando conceitos de montagem, soldagem e eletrônica básica.
 
-Este projeto foi criado para praticar:
+🚧 Status do Projeto
 
-Montagem eletrônica e soldagem
+🔧 Ainda em construção
 
-Integração de sensores e atuadores
+Estrutura montada parcialmente
 
-Trabalho em equipe
+Parte elétrica em andamento
 
-🛠️ Materiais Utilizados
+Ajustes e testes pendentes
+
+🛠️ Materiais Utilizados até agora
 
 Fios
 
@@ -30,23 +32,19 @@ Suporte para pilhas
 
 Motores
 
-Sensor de movimento
-
 ⚡ Etapas de Montagem
-1. Estrutura
+✅ Já concluído
 
-Montagem do chassi do robô
+Montagem do chassi
 
-Fixação dos motores
+Fixação das rodas e motores
 
-Instalação das rodas e suporte da roda boba
+Primeiras soldagens dos fios
 
-2. Eletrônica
+🔜 Próximos passos
 
-Soldagem dos fios nos motores
+Finalizar a instalação do suporte de pilhas
 
-Conexão do suporte de pilhas
+Organizar a fiação
 
-Conexão do sensor de movimento
-
-Organização dos fios
+Testar movimentação básica
